@@ -1,11 +1,23 @@
-# ContactsManager
+# Contacts Manager
 
 ## Description
 
-Projet Java — **Exercice 1 : Le monde des objets**  
-PIGIER Côte d'Ivoire
+Projet Java — **Exercice 1 : Le monde des objets**
 
 Un gestionnaire de contacts qui permet d'ajouter et de rechercher des contacts par nom.
+
+---
+
+
+## Comment ça fonctionne
+
+J'ai créé deux classes :
+
+Contact : représente un contact avec un nom et un numéro de téléphone
+ContactsManager : gère une liste de contacts dans un tableau de 500 éléments
+
+Dans le main, j'ai créé 5 contacts, je les ai ajoutés avec addContact(),
+puis j'ai recherché un contact par son nom avec searchContact() et affiché son numéro.
 
 ---
 
