@@ -2,10 +2,10 @@ public class Main {
 
     public static void main(String[] args) {
 
-        // Étape 1 : Créer l'objet ContactsManager
+        //Créer l'objet ContactsManager
         ContactsManager myContactsManager = new ContactsManager();
 
-        // Étape 2-5 : Contact 1
+        // Contact 1
         Contact contact1 = new Contact();
         contact1.name = "Alice Koné";
         contact1.phoneNumber = "07 01 02 03 04";
@@ -35,7 +35,7 @@ public class Main {
         contact5.phoneNumber = "05 44 33 22 11";
         myContactsManager.addContact(contact5);
 
-        // Étape 7 : Rechercher un contact et afficher son numéro de téléphone
+        //Rechercher un contact et afficher son numéro de téléphone
         Contact found = myContactsManager.searchContact("Bruno Diallo");
 
         if (found != null) {
